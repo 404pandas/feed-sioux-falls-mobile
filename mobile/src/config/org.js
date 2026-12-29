@@ -1,8 +1,7 @@
 // Everything public about Feed Sioux Falls, in one place - a copy of the
 // website's src/config/org.js. Change a link or address in both places.
 //
-// A link set to null is hidden everywhere, rather than shown broken - fill
-// in amazonWishlist once you have it.
+// A link set to null is hidden everywhere, rather than shown broken.
 export const ORG = {
   name: 'Feed Sioux Falls',
   tagline: 'End hunger in Sioux Falls',
@@ -34,7 +33,7 @@ export const ORG = {
     meetup: 'https://www.meetup.com/feeding-sioux-falls-community-outreach-group/',
     zeffy: 'https://www.zeffy.com/en-US/donation-form/feed-sioux-falls',
     pledge: 'https://www.pledge.to/feed-sioux-falls',
-    amazonWishlist: null, // e.g. 'https://www.amazon.com/hz/wishlist/ls/XXXXXXXX'
+    amazonWishlist: 'https://a.co/03ulT9mB', // the item cards are in wishlist.js
   },
 
   textToGive: { keyword: 'FOOD', number: '707070' },
