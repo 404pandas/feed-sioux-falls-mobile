@@ -7,6 +7,7 @@ import PublicFooter from '../../components/PublicFooter';
 import { ContactCard, DonateCard } from '../../components/SupportForms';
 import { Band, PageTitle, SectionHead, EmptyNote } from '../../components/Brand';
 import { NeedCard, NeedsList, usePublicSummary } from '../../components/PublicData';
+import Wishlist from '../../components/Wishlist';
 import { ORG } from '../../config/org';
 import Constants from 'expo-constants';
 import { spacing, typography } from '../../theme/tokens';
@@ -71,15 +72,7 @@ export default function GiveScreen({ navigation }) {
           title="Give items"
           sub={`Drop off any time at ${ORG.pantry.address}. Individually wrapped and travel-size items are easiest to hand out.`}
         />
-        {!!ORG.links.amazonWishlist && (
-          <Button
-            title="Shop our Amazon wish list"
-            iconRight="external"
-            variant="coin"
-            onPress={open(ORG.links.amazonWishlist)}
-            style={{ alignSelf: 'flex-start', marginBottom: spacing.lg }}
-          />
-        )}
+        {!!ORG.links.amazonWishlist && <Wishlist />}
         <Text style={[typography.h2, { marginBottom: 12 }]}>Short on right now</Text>
         {summary && summary.needs.length > 0 && <NeedsList items={summary.needs} />}
         {summary && summary.needs.length === 0 && <EmptyNote>Nothing is running low right now. Thank you!</EmptyNote>}
